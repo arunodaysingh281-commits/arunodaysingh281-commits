@@ -90,6 +90,8 @@
 
 ### 📝 Learning log (auto-updated)
 <!-- LEARNING-LOG:START -->
+- 🔨 [car-price-prediction](https://github.com/arunodaysingh281-commits/car-price-prediction): Ridge regression from scratch in NumPy: predicts car prices with R² 0.89 and finds the price drivers · _Python_ · updated 2026-12-14
+- 🔨 [regional-sales-analysis](https://github.com/arunodaysingh281-commits/regional-sales-analysis): Tableau + Python dashboard comparing US sales regions: KPIs, profit, discount impact and recommendations · _Python_ · updated 2026-12-14
 <!-- LEARNING-LOG:END -->
 
 ---
