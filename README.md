@@ -4,7 +4,7 @@
 <h3 align="center">Data Analyst → Data Scientist → AI/ML Engineer</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=MCA+%2B+MBA+Dual+Degree+%40+IIT;Data+Analytics+%26+Decision+Science;Business+Intelligence+%7C+Power+BI+%7C+Tableau;Machine+Learning+%26+Generative+AI;Open+to+Data+Analyst+%2F+Data+Science+roles" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=MCA+%2B+MBA+Dual+Degree+%40+IIT+Patna;Data+Analytics+%26+Decision+Science;Business+Intelligence+%7C+Power+BI+%7C+Tableau;Machine+Learning+%26+Generative+AI;Open+to+Data+Analyst+%2F+Data+Science+roles" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 **What I bring:** a tech + management blend: I build the analysis *and* explain what the business should do with it.
 
 ### 👨‍💻 About me
-- 🎓 **MCA + MBA dual degree** at IIT. Engineering depth plus business judgement
+- 🎓 **MCA + MBA dual degree** at IIT Patna. Engineering depth plus business judgement
 - 📊 Turn raw data into dashboards and decisions with **SQL, Python, Power BI (DAX) and Tableau**
 - 🤖 Currently going deeper into **Machine Learning and Generative AI**
 - 📚 Preparing for **GATE DA 2027** (Data Science & AI)
@@ -27,33 +27,64 @@
 
 ---
 
-### 🛠️ Tech stack
+### 🛠️ Skills & tools
 
-**Languages & data**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,java,git,github,vscode&theme=dark"/>
 </p>
 
-**BI & visualisation**
+**💻 Languages & databases**
 <p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LINQ%20to%20SQL-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
 
-**AI & tools**
+**📊 Data analysis & statistics**
 <p>
-  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EDA-0E7C86?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Statistical%20Analysis-6A1B9A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
+
+**📈 Visualisation & BI**
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/KPI%20Reporting-2E7D32?style=for-the-badge"/>
+</p>
+
+**🤖 AI & machine learning**
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Intelligent%20Systems-5C6BC0?style=for-the-badge"/>
+</p>
+
+**🧰 Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+**💼 Business skills**
+<p>
+  <img src="https://img.shields.io/badge/Business%20Analysis-00599C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Analytical%20Skills-37474F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Revenue%20%26%20Profit%20Growth-C62828?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/KPI%20Reporting-2E7D32?style=for-the-badge"/>
+</p>
+
+**🎓 Certification:** Professional Certificate Program in Data Analytics, Generative AI, and Adaptive Systems
 
 ---
 
