@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/arunoday06092002"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=arunodaysingh281-commits&style=for-the-badge&color=blueviolet&label=Profile+Views"/>
 </p>
 
@@ -96,4 +97,4 @@
 
 ---
 
-<p align="center"><b>📬 Recruiters: I reply within 24 hours. Open an issue on this repo or reach me through the contact details on my GitHub profile.</b></p>
+<p align="center"><b>📬 Recruiters: I reply within 24 hours. The fastest way to reach me is <a href="https://www.linkedin.com/in/arunoday06092002">LinkedIn</a>.</b></p>
