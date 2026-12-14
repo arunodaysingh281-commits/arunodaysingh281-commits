@@ -84,7 +84,13 @@
   <img src="https://img.shields.io/badge/KPI%20Reporting-2E7D32?style=for-the-badge"/>
 </p>
 
-**🎓 Certification:** Professional Certificate Program in Data Analytics, Generative AI, and Adaptive Systems
+### 🎓 Certifications
+
+| Certification | Issuer | Issued | Credential |
+|---|---|---|---|
+| **Python Developer (Professional level)** | W3Schools | Dec 2026 | [✅ Verify](https://verify.w3schools.com/1RO4ELYM0W) |
+| **Professional Certificate Programme in Data Science and Generative AI** | IIIT Bangalore × upGrad | Nov 2026 | [✅ Verify](https://www.credential.net/a35aa51e-157a-45de-b1e9-e04ce6cb08b6) |
+| **Professional Certificate Program in Data Analytics, Generative AI, and Adaptive Systems** | Simplilearn | Oct 2026 | [✅ Verify](https://success.simplilearn.com/90cc6e46-f094-47c1-9f80-a74128a88741) |
 
 ---
 
